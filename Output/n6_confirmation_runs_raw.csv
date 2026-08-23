@@ -1,0 +1,28 @@
+condition,label,total_timesteps,mean_return,success_rate,train_return,generalization_gap,unique_cells_visited,seed
+baseline_random_n6_100000_seed0,"Baseline (random, N6 hard tier)",100000,0.0,0.0,0.0,0.0,,0
+baseline_random_n6_100000_seed1,"Baseline (random, N6 hard tier)",100000,0.0,0.0,0.0,0.0,,1
+baseline_random_n6_100000_seed2,"Baseline (random, N6 hard tier)",100000,0.0,0.0,0.0,0.0,,2
+curriculum_b_easy_to_hard_n6_100000_seed0,"Curriculum B (easy-to-hard, N6 hard tier)",100000,0.0,0.0,0.5553124999999999,0.5553124999999999,,0
+curriculum_b_easy_to_hard_n6_100000_seed1,"Curriculum B (easy-to-hard, N6 hard tier)",100000,0.0,0.0,0.48046249999999996,0.48046249999999996,,1
+curriculum_b_easy_to_hard_n6_100000_seed2,"Curriculum B (easy-to-hard, N6 hard tier)",100000,0.0,0.0,0.5552125,0.5552125,,2
+curriculum_b_fixed_schedule_n6_100000_seed0,"Curriculum B ablation (fixed schedule, N6 hard tier)",100000,0.0,0.0,0.5226625,0.5226625,,0
+curriculum_b_fixed_schedule_n6_100000_seed1,"Curriculum B ablation (fixed schedule, N6 hard tier)",100000,0.0,0.0,0.4929124999999999,0.4929124999999999,,1
+curriculum_b_fixed_schedule_n6_100000_seed2,"Curriculum B ablation (fixed schedule, N6 hard tier)",100000,0.0,0.0,0.5556374999999999,0.5556374999999999,,2
+baseline_random_n6_300000_seed0,"Baseline (random, N6 hard tier)",300000,0.0,0.0,0.0,0.0,,0
+baseline_random_n6_300000_seed1,"Baseline (random, N6 hard tier)",300000,0.0,0.0,0.0,0.0,,1
+baseline_random_n6_300000_seed2,"Baseline (random, N6 hard tier)",300000,0.0,0.0,0.0,0.0,,2
+curriculum_b_easy_to_hard_n6_300000_seed0,"Curriculum B (easy-to-hard, N6 hard tier)",300000,0.0,0.0,0.54065,0.54065,,0
+curriculum_b_easy_to_hard_n6_300000_seed1,"Curriculum B (easy-to-hard, N6 hard tier)",300000,0.0,0.0,0.5629124999999999,0.5629124999999999,,1
+curriculum_b_easy_to_hard_n6_300000_seed2,"Curriculum B (easy-to-hard, N6 hard tier)",300000,0.0,0.0,0.589075,0.589075,,2
+curriculum_b_fixed_schedule_n6_300000_seed0,"Curriculum B ablation (fixed schedule, N6 hard tier)",300000,0.0,0.0,0.569325,0.569325,,0
+curriculum_b_fixed_schedule_n6_300000_seed1,"Curriculum B ablation (fixed schedule, N6 hard tier)",300000,0.0,0.0,0.5670749999999999,0.5670749999999999,,1
+curriculum_b_fixed_schedule_n6_300000_seed2,"Curriculum B ablation (fixed schedule, N6 hard tier)",300000,0.0,0.0,0.50245,0.50245,,2
+baseline_random_n6_1000000_seed0,"Baseline (random, N6 hard tier)",1000000,0.0,0.0,0.0,0.0,,0
+baseline_random_n6_1000000_seed1,"Baseline (random, N6 hard tier)",1000000,0.0,0.0,0.0,0.0,,1
+baseline_random_n6_1000000_seed2,"Baseline (random, N6 hard tier)",1000000,0.0,0.0,0.0,0.0,,2
+curriculum_b_easy_to_hard_n6_1000000_seed0,"Curriculum B (easy-to-hard, N6 hard tier)",1000000,0.0,0.0,0.5540875000000001,0.5540875000000001,,0
+curriculum_b_easy_to_hard_n6_1000000_seed1,"Curriculum B (easy-to-hard, N6 hard tier)",1000000,0.0,0.0,0.5342375,0.5342375,,1
+curriculum_b_easy_to_hard_n6_1000000_seed2,"Curriculum B (easy-to-hard, N6 hard tier)",1000000,0.0,0.0,0.5359375,0.5359375,,2
+curriculum_b_fixed_schedule_n6_1000000_seed0,"Curriculum B ablation (fixed schedule, N6 hard tier)",1000000,0.0,0.0,0.6425749999999999,0.6425749999999999,,0
+curriculum_b_fixed_schedule_n6_1000000_seed1,"Curriculum B ablation (fixed schedule, N6 hard tier)",1000000,0.0,0.0,0.5221625,0.5221625,,1
+curriculum_b_fixed_schedule_n6_1000000_seed2,"Curriculum B ablation (fixed schedule, N6 hard tier)",1000000,0.0,0.0,0.6032875,0.6032875,,2

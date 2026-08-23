@@ -1,0 +1,10 @@
+label,total_timesteps,mean_return_mean,mean_return_std,success_rate_mean,success_rate_std,n_seeds
+"Baseline (random, N6 hard tier)",100000,0.0,0.0,0.0,0.0,3
+"Baseline (random, N6 hard tier)",300000,0.0,0.0,0.0,0.0,3
+"Baseline (random, N6 hard tier)",1000000,0.0,0.0,0.0,0.0,3
+"Curriculum B (easy-to-hard, N6 hard tier)",100000,0.0,0.0,0.0,0.0,3
+"Curriculum B (easy-to-hard, N6 hard tier)",300000,0.0,0.0,0.0,0.0,3
+"Curriculum B (easy-to-hard, N6 hard tier)",1000000,0.0,0.0,0.0,0.0,3
+"Curriculum B ablation (fixed schedule, N6 hard tier)",100000,0.0,0.0,0.0,0.0,3
+"Curriculum B ablation (fixed schedule, N6 hard tier)",300000,0.0,0.0,0.0,0.0,3
+"Curriculum B ablation (fixed schedule, N6 hard tier)",1000000,0.0,0.0,0.0,0.0,3

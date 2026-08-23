@@ -1,0 +1,7 @@
+condition,label,total_timesteps,mean_return,success_rate,train_return,generalization_gap,unique_cells_visited
+baseline_random_episodic_bonus_10000,"Baseline (random, +episodic exploration bonus)",10000,0.0,0.0,2.187492595238095,2.187492595238095,125.5
+baseline_random_episodic_bonus_100000,"Baseline (random, +episodic exploration bonus)",100000,0.0,0.0,3.405483050000001,3.405483050000001,497.5
+curriculum_b_easy_to_hard_episodic_bonus_10000,"Curriculum B (easy-to-hard, +episodic exploration bonus)",10000,0.0,0.0,2.6566757311827955,2.6566757311827955,16.0
+curriculum_b_easy_to_hard_episodic_bonus_100000,"Curriculum B (easy-to-hard, +episodic exploration bonus)",100000,0.0,0.0,2.31386661,2.31386661,407.0
+curriculum_b_fixed_schedule_episodic_bonus_10000,"Curriculum B ablation (fixed schedule, +episodic exploration bonus)",10000,0.0,0.0,2.6566757311827955,2.6566757311827955,16.0
+curriculum_b_fixed_schedule_episodic_bonus_100000,"Curriculum B ablation (fixed schedule, +episodic exploration bonus)",100000,0.0,0.0,3.5540148,3.5540148,16.0

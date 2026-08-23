@@ -1,0 +1,4 @@
+condition,label,train_return,held_out_return,generalization_gap
+baseline_random,Baseline (random),0.0,0.0,0.0
+curriculum_b_easy_to_hard,Curriculum B (easy-to-hard),0.56345,0.0,0.56345
+curriculum_b_fixed_schedule,Curriculum B ablation (fixed schedule),0.9533125,0.0,0.9533125

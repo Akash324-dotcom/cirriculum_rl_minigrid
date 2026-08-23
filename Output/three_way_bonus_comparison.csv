@@ -1,0 +1,19 @@
+condition,label,total_timesteps,mean_return,success_rate,train_return,generalization_gap,unique_cells_visited,family,variant
+baseline_random_v2_10000,"Baseline v2 (random, N4 hard tier)",10000,0.0,0.0,0.0,0.0,,Baseline,no bonus
+baseline_random_v2_100000,"Baseline v2 (random, N4 hard tier)",100000,0.0,0.0,0.0,0.0,,Baseline,no bonus
+curriculum_b_easy_to_hard_v2_10000,"Curriculum B v2 (easy-to-hard, N4 hard tier)",10000,0.0,0.0,0.56345,0.56345,,Curriculum B (easy-to-hard),no bonus
+curriculum_b_easy_to_hard_v2_100000,"Curriculum B v2 (easy-to-hard, N4 hard tier)",100000,0.0,0.0,0.5999749999999999,0.5999749999999999,,Curriculum B (easy-to-hard),no bonus
+curriculum_b_fixed_schedule_v2_10000,"Curriculum B v2 ablation (fixed schedule, N4 hard tier)",10000,0.0,0.0,0.9533125,0.9533125,,Curriculum B ablation (fixed schedule),no bonus
+curriculum_b_fixed_schedule_v2_100000,"Curriculum B v2 ablation (fixed schedule, N4 hard tier)",100000,0.0,0.0,0.6289625,0.6289625,,Curriculum B ablation (fixed schedule),no bonus
+baseline_random_bonus_10000,"Baseline (random, +exploration bonus)",10000,0.0,0.0,2.0909206071428574,2.0909206071428574,134.25,Baseline,global bonus (Sec. 10)
+baseline_random_bonus_100000,"Baseline (random, +exploration bonus)",100000,0.0,0.0,0.9580829300000001,0.9580829300000001,484.25,Baseline,global bonus (Sec. 10)
+curriculum_b_easy_to_hard_bonus_10000,"Curriculum B (easy-to-hard, +exploration bonus)",10000,0.0,0.0,0.93552008,0.93552008,46.0,Curriculum B (easy-to-hard),global bonus (Sec. 10)
+curriculum_b_easy_to_hard_bonus_100000,"Curriculum B (easy-to-hard, +exploration bonus)",100000,0.0,0.0,0.9563349899999999,0.9563349899999999,743.75,Curriculum B (easy-to-hard),global bonus (Sec. 10)
+curriculum_b_fixed_schedule_bonus_10000,"Curriculum B ablation (fixed schedule, +exploration bonus)",10000,0.0,0.0,0.9771785400000002,0.9771785400000002,16.0,Curriculum B ablation (fixed schedule),global bonus (Sec. 10)
+curriculum_b_fixed_schedule_bonus_100000,"Curriculum B ablation (fixed schedule, +exploration bonus)",100000,0.0,0.0,0.97202939,0.97202939,722.0,Curriculum B ablation (fixed schedule),global bonus (Sec. 10)
+baseline_random_episodic_bonus_10000,"Baseline (random, +episodic exploration bonus)",10000,0.0,0.0,2.187492595238095,2.187492595238095,125.5,Baseline,episodic bonus (Sec. 11)
+baseline_random_episodic_bonus_100000,"Baseline (random, +episodic exploration bonus)",100000,0.0,0.0,3.405483050000001,3.405483050000001,497.5,Baseline,episodic bonus (Sec. 11)
+curriculum_b_easy_to_hard_episodic_bonus_10000,"Curriculum B (easy-to-hard, +episodic exploration bonus)",10000,0.0,0.0,2.6566757311827955,2.6566757311827955,16.0,Curriculum B (easy-to-hard),episodic bonus (Sec. 11)
+curriculum_b_easy_to_hard_episodic_bonus_100000,"Curriculum B (easy-to-hard, +episodic exploration bonus)",100000,0.0,0.0,2.31386661,2.31386661,407.0,Curriculum B (easy-to-hard),episodic bonus (Sec. 11)
+curriculum_b_fixed_schedule_episodic_bonus_10000,"Curriculum B ablation (fixed schedule, +episodic exploration bonus)",10000,0.0,0.0,2.6566757311827955,2.6566757311827955,16.0,Curriculum B ablation (fixed schedule),episodic bonus (Sec. 11)
+curriculum_b_fixed_schedule_episodic_bonus_100000,"Curriculum B ablation (fixed schedule, +episodic exploration bonus)",100000,0.0,0.0,3.5540148,3.5540148,16.0,Curriculum B ablation (fixed schedule),episodic bonus (Sec. 11)

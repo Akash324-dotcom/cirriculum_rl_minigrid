@@ -1,0 +1,25 @@
+condition,label,total_timesteps,mean_return,success_rate,train_return,generalization_gap,unique_cells_visited,family,bonus
+baseline_random_v2_10000,"Baseline v2 (random, N4 hard tier)",10000,0.0,0.0,0.0,0.0,,Baseline,without bonus
+baseline_random_v2_100000,"Baseline v2 (random, N4 hard tier)",100000,0.0,0.0,0.0,0.0,,Baseline,without bonus
+baseline_random_v2_300000,"Baseline v2 (random, N4 hard tier)",300000,0.0,0.0,0.0,0.0,,Baseline,without bonus
+baseline_random_v2_1000000,"Baseline v2 (random, N4 hard tier)",1000000,0.0,0.0,0.0,0.0,,Baseline,without bonus
+curriculum_b_easy_to_hard_v2_10000,"Curriculum B v2 (easy-to-hard, N4 hard tier)",10000,0.0,0.0,0.56345,0.56345,,Curriculum B (easy-to-hard),without bonus
+curriculum_b_easy_to_hard_v2_100000,"Curriculum B v2 (easy-to-hard, N4 hard tier)",100000,0.0,0.0,0.5999749999999999,0.5999749999999999,,Curriculum B (easy-to-hard),without bonus
+curriculum_b_easy_to_hard_v2_300000,"Curriculum B v2 (easy-to-hard, N4 hard tier)",300000,0.0,0.0,0.58585,0.58585,,Curriculum B (easy-to-hard),without bonus
+curriculum_b_easy_to_hard_v2_1000000,"Curriculum B v2 (easy-to-hard, N4 hard tier)",1000000,0.0,0.0,0.584425,0.584425,,Curriculum B (easy-to-hard),without bonus
+curriculum_b_fixed_schedule_v2_10000,"Curriculum B v2 ablation (fixed schedule, N4 hard tier)",10000,0.0,0.0,0.9533125,0.9533125,,Curriculum B ablation (fixed schedule),without bonus
+curriculum_b_fixed_schedule_v2_100000,"Curriculum B v2 ablation (fixed schedule, N4 hard tier)",100000,0.0,0.0,0.6289625,0.6289625,,Curriculum B ablation (fixed schedule),without bonus
+curriculum_b_fixed_schedule_v2_300000,"Curriculum B v2 ablation (fixed schedule, N4 hard tier)",300000,0.0,0.0,0.5651749999999999,0.5651749999999999,,Curriculum B ablation (fixed schedule),without bonus
+curriculum_b_fixed_schedule_v2_1000000,"Curriculum B v2 ablation (fixed schedule, N4 hard tier)",1000000,0.0,0.0,0.22597500000000004,0.22597500000000004,,Curriculum B ablation (fixed schedule),without bonus
+baseline_random_bonus_10000,"Baseline (random, +exploration bonus)",10000,0.0,0.0,2.0909206071428574,2.0909206071428574,134.25,Baseline,with bonus
+baseline_random_bonus_100000,"Baseline (random, +exploration bonus)",100000,0.0,0.0,0.9580829300000001,0.9580829300000001,484.25,Baseline,with bonus
+baseline_random_bonus_300000,"Baseline (random, +exploration bonus)",300000,0.0,0.0,0.48408508999999994,0.48408508999999994,504.0,Baseline,with bonus
+baseline_random_bonus_1000000,"Baseline (random, +exploration bonus)",1000000,0.0,0.0,0.26624877,0.26624877,505.75,Baseline,with bonus
+curriculum_b_easy_to_hard_bonus_10000,"Curriculum B (easy-to-hard, +exploration bonus)",10000,0.0,0.0,0.93552008,0.93552008,46.0,Curriculum B (easy-to-hard),with bonus
+curriculum_b_easy_to_hard_bonus_100000,"Curriculum B (easy-to-hard, +exploration bonus)",100000,0.0,0.0,0.9563349899999999,0.9563349899999999,743.75,Curriculum B (easy-to-hard),with bonus
+curriculum_b_easy_to_hard_bonus_300000,"Curriculum B (easy-to-hard, +exploration bonus)",300000,0.0,0.0,0.50672825,0.50672825,976.25,Curriculum B (easy-to-hard),with bonus
+curriculum_b_easy_to_hard_bonus_1000000,"Curriculum B (easy-to-hard, +exploration bonus)",1000000,0.0,0.0,0.4599103399999999,0.4599103399999999,1020.5,Curriculum B (easy-to-hard),with bonus
+curriculum_b_fixed_schedule_bonus_10000,"Curriculum B ablation (fixed schedule, +exploration bonus)",10000,0.0,0.0,0.9771785400000002,0.9771785400000002,16.0,Curriculum B ablation (fixed schedule),with bonus
+curriculum_b_fixed_schedule_bonus_100000,"Curriculum B ablation (fixed schedule, +exploration bonus)",100000,0.0,0.0,0.97202939,0.97202939,722.0,Curriculum B ablation (fixed schedule),with bonus
+curriculum_b_fixed_schedule_bonus_300000,"Curriculum B ablation (fixed schedule, +exploration bonus)",300000,0.0,0.0,0.42218131999999997,0.42218131999999997,945.25,Curriculum B ablation (fixed schedule),with bonus
+curriculum_b_fixed_schedule_bonus_1000000,"Curriculum B ablation (fixed schedule, +exploration bonus)",1000000,0.0,0.0,0.50052024,0.50052024,1018.5,Curriculum B ablation (fixed schedule),with bonus

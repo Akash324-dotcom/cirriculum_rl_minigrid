@@ -1,0 +1,28 @@
+condition,label,total_timesteps,mean_return,success_rate,train_return,generalization_gap,unique_cells_visited,seed
+baseline_random_n4real_100000_seed0,"Baseline (random, real N4 hard tier)",100000,0.0,0.0,0.0,0.0,,0
+baseline_random_n4real_100000_seed1,"Baseline (random, real N4 hard tier)",100000,0.0,0.0,0.0,0.0,,1
+baseline_random_n4real_100000_seed2,"Baseline (random, real N4 hard tier)",100000,0.0,0.0,0.0,0.0,,2
+curriculum_b_easy_to_hard_n4real_100000_seed0,"Curriculum B (easy-to-hard, real N4 hard tier)",100000,0.59975,0.8,0.8247249999999999,0.22497499999999993,,0
+curriculum_b_easy_to_hard_n4real_100000_seed1,"Curriculum B (easy-to-hard, real N4 hard tier)",100000,0.1505,0.2,0.714625,0.564125,,1
+curriculum_b_easy_to_hard_n4real_100000_seed2,"Curriculum B (easy-to-hard, real N4 hard tier)",100000,0.0,0.0,0.5620124999999999,0.5620124999999999,,2
+curriculum_b_fixed_schedule_n4real_100000_seed0,"Curriculum B ablation (fixed schedule, real N4 hard tier)",100000,0.05391666666666666,0.06666666666666667,0.565525,0.5116083333333334,,0
+curriculum_b_fixed_schedule_n4real_100000_seed1,"Curriculum B ablation (fixed schedule, real N4 hard tier)",100000,0.5360833333333334,0.7333333333333333,0.7819625000000002,0.24587916666666687,,1
+curriculum_b_fixed_schedule_n4real_100000_seed2,"Curriculum B ablation (fixed schedule, real N4 hard tier)",100000,0.14150000000000001,0.2,0.7286874999999999,0.5871875,,2
+baseline_random_n4real_300000_seed0,"Baseline (random, real N4 hard tier)",300000,0.0,0.0,0.0,0.0,,0
+baseline_random_n4real_300000_seed1,"Baseline (random, real N4 hard tier)",300000,0.0,0.0,0.0,0.0,,1
+baseline_random_n4real_300000_seed2,"Baseline (random, real N4 hard tier)",300000,0.0,0.0,0.0,0.0,,2
+curriculum_b_easy_to_hard_n4real_300000_seed0,"Curriculum B (easy-to-hard, real N4 hard tier)",300000,0.7555,1.0,0.8532374999999999,0.09773749999999992,,0
+curriculum_b_easy_to_hard_n4real_300000_seed1,"Curriculum B (easy-to-hard, real N4 hard tier)",300000,0.7135833333333333,0.9333333333333333,0.8396000000000001,0.12601666666666678,,1
+curriculum_b_easy_to_hard_n4real_300000_seed2,"Curriculum B (easy-to-hard, real N4 hard tier)",300000,0.6619166666666667,0.8666666666666667,0.861925,0.20000833333333334,,2
+curriculum_b_fixed_schedule_n4real_300000_seed0,"Curriculum B ablation (fixed schedule, real N4 hard tier)",300000,0.6813333333333332,0.9333333333333333,0.8273375000000001,0.14600416666666682,,0
+curriculum_b_fixed_schedule_n4real_300000_seed1,"Curriculum B ablation (fixed schedule, real N4 hard tier)",300000,0.6147500000000001,0.8,0.8265500000000001,0.2118,,1
+curriculum_b_fixed_schedule_n4real_300000_seed2,"Curriculum B ablation (fixed schedule, real N4 hard tier)",300000,0.7105833333333335,0.9333333333333333,0.8482375000000001,0.13765416666666663,,2
+baseline_random_n4real_1000000_seed0,"Baseline (random, real N4 hard tier)",1000000,0.0,0.0,0.0,0.0,,0
+baseline_random_n4real_1000000_seed1,"Baseline (random, real N4 hard tier)",1000000,0.0,0.0,0.0,0.0,,1
+baseline_random_n4real_1000000_seed2,"Baseline (random, real N4 hard tier)",1000000,0.0,0.0,0.0,0.0,,2
+curriculum_b_easy_to_hard_n4real_1000000_seed0,"Curriculum B (easy-to-hard, real N4 hard tier)",1000000,0.7532500000000001,1.0,0.5891875000000001,-0.1640625,,0
+curriculum_b_easy_to_hard_n4real_1000000_seed1,"Curriculum B (easy-to-hard, real N4 hard tier)",1000000,0.6641666666666666,0.8666666666666667,0.8696124999999999,0.20544583333333333,,1
+curriculum_b_easy_to_hard_n4real_1000000_seed2,"Curriculum B (easy-to-hard, real N4 hard tier)",1000000,0.7135833333333333,0.9333333333333333,0.5006375,-0.2129458333333334,,2
+curriculum_b_fixed_schedule_n4real_1000000_seed0,"Curriculum B ablation (fixed schedule, real N4 hard tier)",1000000,0.7464999999999998,1.0,0.8486499999999998,0.10214999999999996,,0
+curriculum_b_fixed_schedule_n4real_1000000_seed1,"Curriculum B ablation (fixed schedule, real N4 hard tier)",1000000,0.763,1.0,0.8402250000000001,0.0772250000000001,,1
+curriculum_b_fixed_schedule_n4real_1000000_seed2,"Curriculum B ablation (fixed schedule, real N4 hard tier)",1000000,0.46275,0.6,0.8508500000000001,0.3881000000000001,,2

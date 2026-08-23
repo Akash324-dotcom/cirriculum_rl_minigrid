@@ -1,0 +1,10 @@
+condition,label,total_timesteps,mean_return,success_rate,train_return,generalization_gap,unique_cells_visited
+baseline_random,Baseline (random),10000,0.0,0.0,0.0,0.0,
+baseline_random_100000,Baseline (random),100000,0.0,0.0,0.0,0.0,
+baseline_random_300000,Baseline (random),300000,0.0,0.0,0.0,0.0,
+curriculum_b_easy_to_hard,Curriculum B (easy-to-hard),10000,0.0,0.0,0.56345,0.56345,
+curriculum_b_easy_to_hard_100000,Curriculum B (easy-to-hard),100000,0.0,0.0,0.5553124999999999,0.5553124999999999,
+curriculum_b_easy_to_hard_300000,Curriculum B (easy-to-hard),300000,0.0,0.0,0.54065,0.54065,
+curriculum_b_fixed_schedule,Curriculum B ablation (fixed schedule),10000,0.0,0.0,0.9533125,0.9533125,
+curriculum_b_fixed_schedule_100000,Curriculum B ablation (fixed schedule),100000,0.0,0.0,0.5226625,0.5226625,
+curriculum_b_fixed_schedule_300000,Curriculum B ablation (fixed schedule),300000,0.0,0.0,0.569325,0.569325,

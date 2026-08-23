@@ -1,0 +1,17 @@
+model,level_seed,steps_taken,toggle_near_door_count,toggle_total,start_room,max_room_reached,left_starting_room,success,action_left,action_right,action_forward,action_pickup,action_drop,action_toggle,action_done
+baseline,9000,80,0,0,0,0,False,False,0,0,0,0,80,0,0
+baseline,9001,80,0,80,0,0,False,False,0,0,0,0,0,80,0
+baseline,9002,80,0,0,0,0,False,False,0,0,0,0,80,0,0
+baseline,9003,80,0,0,0,0,False,False,0,0,0,0,80,0,0
+baseline,9004,80,0,80,0,0,False,False,0,0,0,0,0,80,0
+baseline,9005,80,0,0,0,0,False,False,0,0,0,0,80,0,0
+baseline,9006,80,0,0,0,0,False,False,0,0,0,0,80,0,0
+baseline,9007,80,0,0,0,0,False,False,0,0,0,0,80,0,0
+adaptive_curriculum,9000,15,3,3,0,3,True,True,1,0,11,0,0,3,0
+adaptive_curriculum,9001,80,2,2,0,2,True,False,31,36,11,0,0,2,0
+adaptive_curriculum,9002,22,3,3,0,3,True,True,3,3,13,0,0,3,0
+adaptive_curriculum,9003,20,3,3,0,3,True,True,1,4,12,0,0,3,0
+adaptive_curriculum,9004,29,3,3,0,3,True,True,3,5,18,0,0,3,0
+adaptive_curriculum,9005,80,1,1,0,1,True,False,6,24,49,0,0,1,0
+adaptive_curriculum,9006,23,3,3,0,3,True,True,2,5,13,0,0,3,0
+adaptive_curriculum,9007,20,3,3,0,3,True,True,2,3,12,0,0,3,0

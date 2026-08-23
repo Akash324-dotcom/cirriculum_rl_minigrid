@@ -1,0 +1,10 @@
+condition,label,total_timesteps,mean_return,success_rate,train_return,generalization_gap,unique_cells_visited
+baseline_random_n4real_10000,"Baseline (random, real N4 hard tier)",10000,0.0,0.0,0.0,0.0,
+baseline_random_n4real_25000,"Baseline (random, real N4 hard tier)",25000,0.0,0.0,0.0,0.0,
+baseline_random_n4real_50000,"Baseline (random, real N4 hard tier)",50000,0.0,0.0,0.0,0.0,
+curriculum_b_easy_to_hard_n4real_10000,"Curriculum B (easy-to-hard, real N4 hard tier)",10000,0.0,0.0,0.56345,0.56345,
+curriculum_b_easy_to_hard_n4real_25000,"Curriculum B (easy-to-hard, real N4 hard tier)",25000,0.0,0.0,0.7324749999999999,0.7324749999999999,
+curriculum_b_easy_to_hard_n4real_50000,"Curriculum B (easy-to-hard, real N4 hard tier)",50000,0.2508333333333333,0.3333333333333333,0.6922624999999999,0.4414291666666666,
+curriculum_b_fixed_schedule_n4real_10000,"Curriculum B ablation (fixed schedule, real N4 hard tier)",10000,0.0,0.0,0.9533125,0.9533125,
+curriculum_b_fixed_schedule_n4real_25000,"Curriculum B ablation (fixed schedule, real N4 hard tier)",25000,0.0,0.0,0.58945,0.58945,
+curriculum_b_fixed_schedule_n4real_50000,"Curriculum B ablation (fixed schedule, real N4 hard tier)",50000,0.05241666666666667,0.06666666666666667,0.5187124999999999,0.46629583333333324,
